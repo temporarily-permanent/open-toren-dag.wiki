@@ -27,6 +27,7 @@
 * open blender > Edit > preferences > Add-ons > Install > MapsModelImporter.zip (don't unzip) > Install Add-on > find MMI (Import-Export: Maps Models Importer) and enable plugin
 
 * open blender > file > import > Google Maps Capture (.rdc) > select capture from earlier > wait
+* Hi welcome Back, my old friend, how have you been > press F3 > select france (we don't need france) > goto outliner > right click > DELETE HIERARCY 
 
-
-[mesh cleanup script](https://gitlab.com/VupliDerts/maps-3d-mesh-cleanup/-/blob/master/mesh_cleanup.py?ref_type=heads)
+## mesh cleanup
+* goto [mesh cleanup script](https://gitlab.com/VupliDerts/maps-3d-mesh-cleanup/-/blob/master/mesh_cleanup.py?ref_type=heads) and copy text > goto blender > window > Toggle System Console > arrange window layout > Scripting > new > ctrl + v > read script and inspect settings > press play, go make coffee, pray to god and hope your system can handle this
