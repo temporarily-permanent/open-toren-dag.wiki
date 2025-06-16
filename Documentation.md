@@ -26,9 +26,8 @@ For detailed setup instructions and troubleshooting, refer to the [Getting start
 3. Go to **Headset settings > Developer Mode** and then enable **Developer mode.**
 4. Use a USB-C cable to connect the headset to your computer, and then put on the headset.
 5. Go to **Settings > Advanced > Developer,** and then enable **Enable custom settings** and **MTP Notification.**
-6. (optional) When asked to allow USB debugging, select **Always allow from this computer.** 
-<br>
-#To Verify the connection:
+6. (optional) When asked to allow USB debugging, select **Always allow from this computer.** <br>
+# To Verify the connection:
 1. Open the existing Unity project.
 2. Navigate to **File > Build Settings.**
 3. In the **platform** list, select **Android,** and then select **Switch Platform.** if the target is already set to **Android,** Skip to the next step.
