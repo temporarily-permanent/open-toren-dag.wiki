@@ -56,6 +56,5 @@ To enable ADB:
 **macOS:** Skip to step 3, as you don't need any additional USB drivers.
 3. Add the installation directory to your system path.
 **Windows:** If you are using the Android SDK installed with Unity, the installation path should look similar to the following: 
-> 
-C:\Program Files\Unity\Hub\Editor\<version>\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools 
+>  C:\Program Files\Unity\Hub\Editor\<version>\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools 
 >
