@@ -36,7 +36,7 @@ If the app runs succesfully on the headset, you have properly connected your dev
 
 After verifying that your device is connected, set up the following tools to assist with connecting, testing, and debugging your device:
 * [Android Debug Bridge (ADB)](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#enable-adb) Android Debug Bridge (ADB) is a command-line tool included with the [Android SDK](https://developer.android.com/studio) that you [installed with the Unity Editor](https://developers.meta.com/horizon/documentation/unity/unity-development-overview/). You can use ADB to install apps and issue other commands from the computer.
-> [Link ](https://developer.android.com/studio/command-line/adb) <br>
+> [Link ](https://github.com/temporarily-permanent/open-toren-dag/wiki/SETTING-UP-YOUR-DEVICE#set-up-link) <br>
 Link is a development tool that enables you to stream applications from your development machine to a Meta Quest headset. With Link, you can significantly decrease XR application development time by launching your app on your headset directly from the Scene view of the Unity Editor, without the need to build and deploy the app for an Android platform. you do this by simply pluggin in the USB-C and start a Link session with your computer.<br>
 **Note:** Link is currently only supported on Windows.
 >
@@ -72,5 +72,23 @@ For additional documentation on using ADB with Meta Quest devices, including man
 FOr motre detailed information about using ADB, see [Android Debug Bridge](https://developer.android.com/studio/command-line/adb) <br>
 
 # Set up Link
+**Note:** Link is currently only supported on Windows. If you are developing on macOS, or developing without access to a headset, use [Meta XR Simulator](https://developers.meta.com/horizon/documentation/unity/xrsim-getting-started) <br>
+
+To set up link on your development machine:
+1. [Download Link](https://www.oculus.com/download_app/?id=1582076955407037) <br>
+2. Put on your headset
+3. Open the **Quick Settings** window by selecting the clock on the left side of the menu bar.
+4. Open **Settings,** select **System > Quest Link,** and toggle **Quest Link** on.
+5. Select **Launch Quest Link** to start Link on your development machine and on your headset.
+
+For more details on Link, see [Use Link for App Development](https://developers.meta.com/horizon/documentation/unity/unity-link) <br>
+
+# Download and install MQDH
+Meta Quest Developer Hub (MQDH) is an application for Windows and MacOS that allows developers to manage their devices, debug their apps, and submit their apps to the Store.
+1. Download and install the Meta Quest Developer Hub application for [macOS](https://developers.meta.com/horizon/downloads/package/oculus-developer-hub-mac) or [Windows](https://developers.meta.com/horizon/downloads/package/oculus-developer-hub-win) <br>
+2. Open the application and log in using your Meta Developer credentials
+3. n the left navigation pane, choose **Device Manager.**  All the devices you have set up are displayed in the main pane. Each device is shown with its status, which includes the device ID and connection status. The active device shows a green **Active** designator.
+
+For more information about MQDH, see [Meta Quest Developer Hub Overview.](https://developers.meta.com/horizon/documentation/unity/ts-mqdh/) <br>
 
 
