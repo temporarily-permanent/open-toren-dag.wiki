@@ -39,3 +39,4 @@ After verifying that your device is connected, set up the following tools to ass
 > Link <br>
 Link is a development tool that enables you to stream applications from your development machine to a Meta Quest headset. With Link, you can significantly decrease XR application development time by launching your app on your headset directly from the Scene view of the Unity Editor, without the need to build and deploy the app for an Android platform. you do this by simply pluggin in the USB-C and start a Link session with your computer.<br>
 **Note:** Link is currently only supported on Windows.
+<
