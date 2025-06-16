@@ -58,3 +58,6 @@ To enable ADB:
 **Windows:** If you are using the Android SDK installed with Unity, the installation path should look similar to the following: 
 >  C:\Program Files\Unity\Hub\Editor\<version>\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools 
 >
+**macOS:** If you are using the Android SDK installed with Unity, the installation path should look similar to the following:
+> /Applications/Unity/Hub/Editor/<version>/PlaybackEngines/AndroidPlayer/SDK/platform-tools
+>
