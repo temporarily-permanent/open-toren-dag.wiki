@@ -68,5 +68,6 @@ You should see output similar to the following:
 >  List of devices attached
  1PASH9BB939351	device
 >
-For additional documentation on using ADB with Meta Quest devices, including manual app installation, additional commands, and troubleshooting, see [Android Debug Bridge for Meta Quest]( additional documentation on using ADB with Meta Quest devices, including manual app installation, additional commands, and troubleshooting,) in the official Android documentation.
+For additional documentation on using ADB with Meta Quest devices, including manual app installation, additional commands, and troubleshooting, see [Android Debug Bridge for Meta Quest]( additional documentation on using ADB with Meta Quest devices, including manual app installation, additional commands, and troubleshooting,) 
+in the official Android documentation.
 
