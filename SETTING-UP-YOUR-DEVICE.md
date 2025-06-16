@@ -61,3 +61,10 @@ To enable ADB:
 **macOS:** If you are using the Android SDK installed with Unity, the installation path should look similar to the following:
 > /Applications/Unity/Hub/Editor/<version>/PlaybackEngines/AndroidPlayer/SDK/platform-tools
 >
+4. Open the command line on your development machine and run the following command to check the connected device:
+> adb devices 
+>
+You should see output similar to the following: 
+>  List of devices attached
+ 1PASH9BB939351	device
+>
