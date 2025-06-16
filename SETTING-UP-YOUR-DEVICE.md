@@ -52,5 +52,7 @@ ADB is included with Unity’s Android SDK tools installation and located inside
 To enable ADB:
 1. Ensure that you have [connected the device via USB](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#connect-your-headset-via-usb)
 2. Install the Oculus USB driver. <br>
-**Windows:** Download the [OEM USB driver](https://developers.meta.com/horizon/downloads/package/oculus-adb-drivers/), extract the oculus-adb-driver-2.0 ZIP file, go to the /oculus-go-adb-driver-2.0/usb_driver/ folder, right-click the android_winusb.inf file, and select **Install.**
-
+**Windows:** Download the [OEM USB driver](https://developers.meta.com/horizon/downloads/package/oculus-adb-drivers/), extract the oculus-adb-driver-2.0 ZIP file, go to the /oculus-go-adb-driver-2.0/usb_driver/ folder, right-click the android_winusb.inf file, and select **Install.** <br>
+**macOS:** Skip to step 3, as you don't need any additional USB drivers.
+3. Add the installation directory to your system path.
+**Windows:** If you are using the Android SDK installed with Unity, the installation path should look similar to the following: > C:\Program Files\Unity\Hub\Editor\<version>\Editor\Data\PlaybackEngines\AndroidPlayer\SDK\platform-tools >
