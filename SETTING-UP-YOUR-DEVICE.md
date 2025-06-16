@@ -43,5 +43,14 @@ Link is a development tool that enables you to stream applications from your dev
 
 # Enable Android Debug Bridge
 Android Debug Bridge (ADB) is a command-line utility that enables you to perform a number of useful actions during XR development, including:
+* Installing apps to your headset
+* Debugging apps on your headset
+* Copying files to your headset
 
+ADB is included with Unity’s Android SDK tools installation and located inside the /Android/SDK/platform-tools/ folder. <br>
+
+To enable ADB:
+1. Ensure that you have [connected the device via USB](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#connect-your-headset-via-usb)
+2. Install the Oculus USB driver. <br>
+**Windows:** Download the [OEM USB driver](https://developers.meta.com/horizon/downloads/package/oculus-adb-drivers/), extract the oculus-adb-driver-2.0 ZIP file, go to the /oculus-go-adb-driver-2.0/usb_driver/ folder, right-click the android_winusb.inf file, and select **Install.**
 
