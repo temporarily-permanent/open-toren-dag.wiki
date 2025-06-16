@@ -13,7 +13,27 @@ To fully set up your device for development and testing, you need the following:
 * An Android or iOS mobile device with the [Meta Horizon mobile app](https://www.meta.com/help/quest/articles/getting-started/getting-started-with-quest-2/install-meta-horizon-mobile-app/)
 
 # Pair headset with Meta Horizon mobile app
-1. Open the Meta Horizon app. <br>
+1. Open the Meta Horizon app. 
+<br>
 For instructions on installing the Meta Horizon mobile app, see [Install the Meta Horizon mobile app on your phone.](https://www.meta.com/help/quest/articles/getting-started/getting-started-with-quest-2/install-meta-horizon-mobile-app/)
-2.
+2. Sign in with your Meta developer account credentials through the app.
+3. Pair your headset with the app.
+4. Put on your headset and follow the instructions in the headset to finish the setup.
+For detailed setup instructions and troubleshooting, refer to the [Getting started with your Meta Quest](https://www.meta.com/help/quest/articles/getting-started/) support page.
 
+# Set your device to "Developer Mode"
+1. Open the Meta Horizon mobile app.
+2. Navigate to **Menu > Devices** and then select your device.
+3. Go to **Headset settings > Developer Mode** and then enable **Developer mode.**
+4. Use a USB-C cable to connect the headset to your computer, and then put on the headset.
+5. Go to **Settings > Advanced > Developer,** and then enable **Enable custom settings** and **MTP Notification.**
+6. (optional) When asked to allow USB debugging, select **Always allow from this computer.**
+To Verify the connection:
+1. Open the existing Unity project.
+2. Navigate to **File > Build Settings.**
+3. In the **platform** list, select **Android,** and then select **Switch Platform.** if the target is already set to **Android,** Skip to the next step.
+4. In the **platform** list, select the Meta headset. if you don't see the meta headset in the list, select **Refresh.** 
+5. Select **Build And Run,** specify a name and location for the .apk(android executable) file to output, and select **Save** to build the app and run it on your headset.
+If the app runs succesfully on the headset, you have properly connected your device. 
+<br>
+After verifying that your device is connected, set up the following tools to assist with connecting, testing, and debugging your device:
