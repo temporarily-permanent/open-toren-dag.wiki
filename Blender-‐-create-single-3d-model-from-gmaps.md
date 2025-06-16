@@ -9,6 +9,8 @@
 * make sure path points to gchrome
 
 3. use renderdoc to capture gmaps
-* open renderdoc
+* open renderdoc > ignore update popup > File > inject Into Process
+* open Gchrome shortcut > DO NOT click ok > remember PID > goto renderdoc > refresh and find PID > Inject
+*
 
 [mesh cleanup script](https://gitlab.com/VupliDerts/maps-3d-mesh-cleanup/-/blob/master/mesh_cleanup.py?ref_type=heads)
