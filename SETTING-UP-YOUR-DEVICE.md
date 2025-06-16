@@ -32,7 +32,7 @@ For detailed setup instructions and troubleshooting, refer to the [Getting start
 3. In the **platform** list, select **Android,** and then select **Switch Platform.** if the target is already set to **Android,** Skip to the next step.
 4. In the **platform** list, select the Meta headset. if you don't see the meta headset in the list, select **Refresh.** 
 5. Select **Build And Run,** specify a name and location for the .apk(android executable) file to output, and select **Save** to build the app and run it on your headset.
-If the app runs succesfully on the headset, you have properly connected your device. 
-<br>
+If the app runs succesfully on the headset, you have properly connected your device. <br>
+
 After verifying that your device is connected, set up the following tools to assist with connecting, testing, and debugging your device:
 * [Android Debug Bridge (ADB)](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#enable-adb) Android Debug Bridge (ADB) is a command-line tool included with the [Android SDK](https://developer.android.com/studio) that you [installed with the Unity Editor](https://developers.meta.com/horizon/documentation/unity/unity-development-overview/). You can use ADB to install apps and issue other commands from the computer.
