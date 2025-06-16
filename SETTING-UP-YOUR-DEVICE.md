@@ -36,3 +36,5 @@ If the app runs succesfully on the headset, you have properly connected your dev
 
 After verifying that your device is connected, set up the following tools to assist with connecting, testing, and debugging your device:
 * [Android Debug Bridge (ADB)](https://developers.meta.com/horizon/documentation/unity/unity-env-device-setup#enable-adb) Android Debug Bridge (ADB) is a command-line tool included with the [Android SDK](https://developer.android.com/studio) that you [installed with the Unity Editor](https://developers.meta.com/horizon/documentation/unity/unity-development-overview/). You can use ADB to install apps and issue other commands from the computer.
+> Link
+Link is a development tool that enables you to stream applications from your development machine to a Meta Quest headset. With Link, you can significantly decrease XR application development time by launching your app on your headset directly from the Scene view of the Unity Editor, without the need to build and deploy the app for an Android platform.
