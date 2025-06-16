@@ -13,8 +13,7 @@ To fully set up your device for development and testing, you need the following:
 * An Android or iOS mobile device with the [Meta Horizon mobile app](https://www.meta.com/help/quest/articles/getting-started/getting-started-with-quest-2/install-meta-horizon-mobile-app/)
 
 # Pair headset with Meta Horizon mobile app
-1. Open the Meta Horizon app. 
-<br>
+1. Open the Meta Horizon app. <br>
 For instructions on installing the Meta Horizon mobile app, see [Install the Meta Horizon mobile app on your phone.](https://www.meta.com/help/quest/articles/getting-started/getting-started-with-quest-2/install-meta-horizon-mobile-app/)
 2. Sign in with your Meta developer account credentials through the app.
 3. Pair your headset with the app.
