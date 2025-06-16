@@ -91,4 +91,9 @@ Meta Quest Developer Hub (MQDH) is an application for Windows and MacOS that all
 
 For more information about MQDH, see [Meta Quest Developer Hub Overview.](https://developers.meta.com/horizon/documentation/unity/ts-mqdh/) <br>
 
-
+# Learn more
+To learn more about Meta Quest device setup and connection, see the following resources:
+* [Getting started with your Meta Quest support page](https://www.meta.com/help/quest/articles/getting-started/)
+* [Android Debug Bridge for Meta Quest](https://developers.meta.com/horizon/documentation/unity/ts-adb/)
+* [Use Link for App Development](https://developers.meta.com/horizon/documentation/unity/unity-link/)
+* [Meta Quest Developer Hub Overview](https://developers.meta.com/horizon/documentation/unity/ts-mqdh/)
