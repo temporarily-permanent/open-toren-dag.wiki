@@ -1,9 +1,10 @@
 # About
 this page serves a strategy report on what (did'nt) worked on the first run of open toren dag on 14-6-25 and what we as team learnt that day.
 
-# a technology adverse crowd
+# a technology-adverse crowd
 open toren dag is a vr exhabition, attendend mainly (only) by a technology adverse crowd,
 - age groups mainly consist of the following ranges; 7-15 40-65, so one should think of families, 
+- < 15, this group to try out this vr thing, because it's new them. they are more accepting of controllers, because 
 
 open toren dag is een vr tentoonstelling die alleen maar bezocht wordt door een 
 ## 
