@@ -14,8 +14,8 @@
 * open Gchrome shortcut > DO NOT click ok > remember PID > goto renderdoc > refresh and find PID > Inject
 * back to Gchrome > now click ok > Gmaps and find POI > layers > more > check Wereldbolweergave
 
-### checkpoint - you now have;
-* a chrome instance with Gmaps open, the window has opaque debug text rendered atop, at the top.
+### checkpoint - you should now have;
+* a chrome instance with Gmaps open, the window has opaque debug text rendered on top of browser content, at the top.
 * a tab in renderdoc containing Status, Tools and Captures.
 
 * set Capture After Delay Timer > start the timer > make sure you are moving the Gmaps window during the capture
