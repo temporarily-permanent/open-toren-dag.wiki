@@ -21,7 +21,6 @@
 * set Capture After Delay Timer > start the timer > make sure you are moving the Gmaps window during the capture
 * select and save the capture
 
-## convert capture to model in blender
 
 ### setup blender
 * open blender > Edit > preferences > Add-ons > Install > MapsModelImporter.zip (don't unzip) > Install Add-on > find MMI (Import-Export: Maps Models Importer) and enable plugin
