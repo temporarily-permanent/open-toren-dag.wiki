@@ -23,9 +23,10 @@
 
 ## convert capture to model in blender
 
-### setup
+### setup blender
 * open blender > Edit > preferences > Add-ons > Install > MapsModelImporter.zip (don't unzip) > Install Add-on > find MMI (Import-Export: Maps Models Importer) and enable plugin
 
+## convert capture to model in blender
 * open blender > file > import > Google Maps Capture (.rdc) > select capture from earlier > wait
 * Hi welcome Back, my old friend, how have you been > press F3 > select france (we don't need france) > goto outliner > right click > DELETE HIERARCY 
 
