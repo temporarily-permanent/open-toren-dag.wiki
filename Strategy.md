@@ -1,5 +1,5 @@
 # About
-this page 
+this page serves a strategy report on what (did'nt) worked on the first run of open toren dag on 14-6-25 and what we as team learnt that day.
 
 # needed domain knowledge
 open toren dag is a vr exhabition, attendend mainly (only) by a technology adverse crowd,
