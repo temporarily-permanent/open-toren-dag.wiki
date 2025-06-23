@@ -2,7 +2,7 @@
 
 This section explains the overall structure and functionality of the Music UI, focusing on key components like the `Dropdown`, `AudioSource`, and the interaction with the music player.
 
-## UI
+## UI Prefab
 
 ### MusicPlayer
 The main component for handling music playback and user interface elements related to music.
